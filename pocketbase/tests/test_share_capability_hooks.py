@@ -866,10 +866,12 @@ def test_a_failure_while_deleting_an_accounts_capabilities_fails_the_account_del
 def test_the_create_hook_accepts_a_well_formed_row_and_refuses_a_foreign_snapshot():
     snapshot = {"id": "snapresumeaaaa1", "user": A, "source_kind": "resume", "source_id": "resumeaaaaaaaa1",
                 "content_checksum": checksum(MARKUP_A), "markup": "snapshot_abc.html"}
+    # guardCreate reads the real clock, so this row expires after today, not after NOW.
+    row = _row(expires_at=fmt(int(datetime.now(timezone.utc).timestamp() * 1000) + 30 * DAY))
     out = run([
-        {"call": "guardCreate", "row": _row(), "snapshot": snapshot},
-        {"call": "guardCreate", "row": _row(), "snapshot": dict(snapshot, user=B)},
-        {"call": "guardCreate", "row": _row(), "snapshot": None},
+        {"call": "guardCreate", "row": row, "snapshot": snapshot},
+        {"call": "guardCreate", "row": row, "snapshot": dict(snapshot, user=B)},
+        {"call": "guardCreate", "row": row, "snapshot": None},
     ])
     ok, foreign, missing = out["results"]
     assert "threw" not in ok
