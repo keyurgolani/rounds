@@ -2,18 +2,26 @@
 
 Rounds is a self-hostable career command center that connects a person's canonical professional history and evidence to the opportunities they pursue, the artifacts they submit, the interviews they prepare for, the practice they complete, and the next actions they should take.
 
+It is an open-source workspace for preparing for interviews and running a job search, on a server you control. Practice, applications and resumes live together and share one library of your career.
+
 ![Rounds dashboard](docs/screenshots/02-dashboard.png)
+
+- **Practice:** system design on a drawing canvas, 225 coding questions with a real test runner, an AI-assisted coding round, take-home projects and behavioral stories.
+- **Apply:** companies, interviews, offers and to-dos, grouped by job search.
+- **Resumes:** 19 templates, tailoring to a job posting, ATS checks, version history, and export to PDF, Word, HTML, Markdown, plain text and JSON Resume.
+- **One career library:** jobs, projects, stories and results, linked to each other. Resumes draw from it, and when AI reads an old resume into it, you review each new item and edit before it is saved.
+- **Your AI, your keys:** AI features use the provider you choose, and your keys are encrypted at rest.
 
 <p align="center">
   <img src="docs/screenshots/05-system-design-diagram.png" alt="System design with Mermaid diagrams" width="49%" />
   <img src="docs/screenshots/06-coding-monaco.png" alt="Coding with Monaco and a real test runner" width="49%" />
 </p>
 
-<p align="center"><strong>📸 <a href="SHOWCASE.md">See the full visual showcase »</a></strong> — system design, coding, behavioral, applications, and Resume Studio.</p>
+**[Try the live demo](https://rounds.keyurgolani.name)** · [Visual tour](SHOWCASE.md) · [Run it yourself](#local-development)
 
-Current release: **v1.0.0**
+**Where it is going:** I have designed the next version around a single career profile, where AI proposes and a person decides. The plan is public in the [issues](https://github.com/keyurgolani/rounds/issues), and the first groundwork is merged.
 
-Hosted demo: **https://rounds.keyurgolani.name**
+I designed and built Rounds, directing AI agents to deliver my design.
 
 Demo login on the hosted instance:
 
@@ -39,7 +47,7 @@ Opened without steps 1 and 2, the share dialog says it can't create a new link y
 - AI Assisted Coding rounds with multi-file Monaco workspace, AI chat (Ask mode) using your configured provider, per-checkpoint test runner, and a rubric-grade submission flow.
 - Behavioral prep with competency-tagged questions, STAR story guidance, personal anecdotes, and question-to-story linking.
 - Application tracking with companies, roles, statuses, rounds, offers, campaign context, and todos.
-- Resume Studio with four templates, per-section editors, drag-and-drop reordering, JD-aware tailoring, ATS scoring, version history, AI bullet rewrites, server-rendered PDFs, exports to DOCX / HTML / Markdown / plain text / JSON Resume, and public share links.
+- Resume Studio with 19 templates, per-section editors, drag-and-drop reordering, JD-aware tailoring, ATS scoring, version history, AI bullet rewrites, server-rendered PDFs, exports to DOCX / HTML / Markdown / plain text / JSON Resume, and public share links.
 - Command center, theme controls, streak tracking, and dashboard widgets for day-to-day prep.
 
 ## Stack

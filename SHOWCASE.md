@@ -67,7 +67,7 @@ Track every company from wishlist to offer, with statuses, rounds, interviewers,
 
 ## 📄 Resume Studio
 
-Four templates, per-section editors with drag-and-drop reordering, a live document preview, JD-aware tailoring, ATS scoring, version history, AI bullet rewrites, server-rendered PDFs, and exports to DOCX / HTML / Markdown / plain text / JSON Resume — plus public share links.
+19 templates, per-section editors with drag-and-drop reordering, a live document preview, JD-aware tailoring, ATS scoring, version history, AI bullet rewrites, server-rendered PDFs, and exports to DOCX / HTML / Markdown / plain text / JSON Resume — plus public share links.
 
 ### Section editor + live preview
 ![Resume editor](docs/screenshots/09-resume-editor.png)
@@ -87,7 +87,7 @@ Four templates, per-section editors with drag-and-drop reordering, a live docume
 | **Real-World Problems** | Multi-day take-home builds graded against a written rubric |
 | **Behavioral** | STAR stories · competency tags · reusable anecdotes |
 | **Applications** | Wishlist → Offer pipeline · rounds · interviewers · campaigns · todos |
-| **Resume Studio** | 4 templates · ATS scoring · JD tailoring · PDF/DOCX/MD export · share links |
+| **Resume Studio** | 19 templates · ATS scoring · JD tailoring · PDF/DOCX/MD export · share links |
 | **Stack** | React 18 + Vite + Tailwind · PocketBase + SQLite · FastAPI runner · Docker/K8s |
 
 ---
